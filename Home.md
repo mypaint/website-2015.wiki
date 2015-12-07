@@ -6,4 +6,4 @@ MyPaint.Org is the landing page for [MyPaint](https://github.com/mypaint) and po
 * Submit Artwork for Gallery
 * Reporting and Submitting Bugs or fixes
 
-This Wiki is currently under development. Please visit issue #5 to keep up with the updates.
+This Wiki is currently under development. Please visit [Issue #5](https://github.com/mypaint/mypaint.github.io/issues/5) to keep up with the updates.
