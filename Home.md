@@ -1,1 +1,7 @@
-Welcome to the mypaint.github.io wiki!
+MyPaint.Org is the landing page for [MyPaint](https://github.com/mypaint) and point users and future contributers to the correct places in our project. MyPaint.Org uses [Github Pages](https://pages.github.com/) for hosting and Jekyll for our Static Site Generator. 
+
+* Getting Started with Jekyll
+* How to submit a post.
+* Submit a Brush Pack.
+* Submit Artwork for Gallery
+* Reporting and Submitting Bugs or fixes
