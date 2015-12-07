@@ -1,1 +1,1 @@
-[Back to Wiki Home](https://github.com/mypaint/mypaint.github.io/wiki)
+This wiki's content is available under [Public Domain](https://creativecommons.org/licenses/publicdomain/)
