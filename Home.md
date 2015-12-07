@@ -5,3 +5,5 @@ MyPaint.Org is the landing page for [MyPaint](https://github.com/mypaint) and po
 * Submit a Brush Pack.
 * Submit Artwork for Gallery
 * Reporting and Submitting Bugs or fixes
+
+This Wiki is currently under development. Please visit issue #5 to keep up with the updates.
