@@ -9,3 +9,7 @@ We use Jekyll as our CMS and static site generator. To get started you need to i
 ~$ jekyll serve --safe
 ## open brower to localhost:4000
 ```
+
+Please visit [jekyll's] website for more information about using jekyll.
+
+[jekyll's]: https://jekyllrb.com/
