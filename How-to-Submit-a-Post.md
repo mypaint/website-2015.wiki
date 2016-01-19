@@ -52,6 +52,7 @@ List of ids for images. They are mainly used for text wrapping.
     }
 ```
 **Discourse Comments**
+
 MyPaint.Org Blog's Comment system is powered by our Discourse site over at http://community.mypaint.org. Comments are enabled by default for all new posts. If you wish to disable comments for a blog post, add this to your Front Matter of your Markdown document.
 
 ```md
