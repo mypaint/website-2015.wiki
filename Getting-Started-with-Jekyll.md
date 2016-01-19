@@ -4,8 +4,8 @@ We use Jekyll as our CMS and static site generator. To get started you need to i
 ```bash
 ~$ gem install jekyll
 ## Fork mypaint.github.io
-~$ git clone /your/fork/repsitory/
-~$ cd repository/
+~$ git clone https://github.com/YOUR_USERNAME/mypaint.github.io.git #You can also use SSH as well.
+~$ cd mypaint.github.io/
 ~$ jekyll serve --safe
 ## open brower to localhost:4000
 ```
