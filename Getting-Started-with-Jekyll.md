@@ -10,7 +10,7 @@ We use Jekyll as our CMS and static site generator. To get started you need to i
 ## open brower to localhost:4000
 ```
 
-Please visit [jekyll's] website for more information about using jekyll. Also visit [this documentation page][github.forking] if you want to know how to fork on Github.
+Please visit [jekyll's] website for more information about using jekyll. Also visit [Github's Bootcamp Page][github.bootcamp] if you want to learn how to get started using Git and Github.
 
 [jekyll's]: https://jekyllrb.com/
-[github.forking]: https://help.github.com/articles/fork-a-repo/
+[github.bootcamp]: https://help.github.com/categories/bootcamp/
