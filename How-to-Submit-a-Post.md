@@ -61,7 +61,7 @@ comments: off
 ----
 ```
 
-You can also just connect a thread from our Discourse site if you don't wish to create a new thread for the blog post. You will need the `topicId` which is in the thread URL.
+You can also just connect a thread from our Discourse site if you don't wish to create a new thread for the blog post. Keep in mind that the thread already needs to be created before you post in order for it to work. You will need the `topicId` which is in the thread URL.
 
 ```
 http://community.mypaint.org/t/the-state-of-mypaint-org/128 <-- topicId
