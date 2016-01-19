@@ -51,5 +51,28 @@ List of ids for images. They are mainly used for text wrapping.
     float: right; 
     }
 ```
+**Discourse Comments**
+MyPaint.Org Blog's Comment system is powered by our Discourse site over at http://community.mypaint.org. Comments are enabled by default for all new posts. If you wish to disable comments for a blog post, add this to your Front Matter of your Markdown document.
+
+```md
+----
+comments: off
+----
+```
+
+You can also just connect a thread from our Discourse site if you don't wish to create a new thread for the blog post. You will need the `topicId` which is in the thread URL.
+
+```
+http://community.mypaint.org/t/the-state-of-mypaint-org/128 <-- topicId
+```
+
+Then add the `topicId` to your Front Matter of your Markdown document under `discourseID`.
+
+```md
+---
+discourseID: 128
+---
+```
+
 
 [Kramdown]: http://kramdown.gettalong.org/
