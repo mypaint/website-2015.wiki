@@ -1,5 +1,3 @@
-All of our posts are in the `_posts` folder. 
-
 All of our documents on our Jekyll Site are written in Markdown using the [Kramdown] markdown syntax.
 
 Use Reference Style when it comes to adding Link or Images to your Document. With the Kramdown Markdown, you can also assign classes and id to your images.
