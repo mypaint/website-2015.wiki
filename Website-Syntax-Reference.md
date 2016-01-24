@@ -1,10 +1,36 @@
 All of our documents on our Jekyll Site are written in Markdown using the [Kramdown] markdown syntax.
 
+<a name="structure"></a>
+[**Website Folder Structure**](#structure)
+
+Here is a basic breakdown of our website and where to find everything.
+```
+assets: Where our image assets are stored.
+  |discourse: Assets for community forums.
+  |pages: Images for our individual webpages
+  |posts: Images for our blog posts
+css: style sheets location
+_includes: Location for our head, header, and footer html files.
+_layouts: Page layouts that pull in the necessary includes.
+_posts: Blog post files location.
+about.md
+CNAME: Domain Identifier
+_config.yml: The main configuration file for our Jekyll site
+downloads.md
+favicon.ico: Website Icon
+feed.xml: RSS 
+index.html
+join.md
+```
 <a name="filename"></a>
 [**Filename Formats**](#filename)
 
-TODO: Need to Write
-
+This is a list of file name scheme for the majority of our files.
+```
+Blog Post: YYYY-MM-DD-title-of-blog.md
+Images: YYYY-MM-DD-image-name.jpg
+Pages: permalink-name.md
+```
 <a name="matter"></a>
 [**Jekyll Front Matter**](#matter)
 
