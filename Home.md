@@ -3,7 +3,7 @@ MyPaint.Org is the landing page for [MyPaint](https://github.com/mypaint) and po
 * [[Getting Started with Jekyll]].
 * [[Submitting Blog Posts, Artwork, or Brushespacks.]].
 * [[Website Syntax Reference]]
-* [[Reporting and Submitting Bugs or fixes]].
+* [[Reporting Bugs, or Submitting Fixes]].
 
 This Wiki is currently under development. Please visit [Issue #5](https://github.com/mypaint/mypaint.github.io/issues/5) to keep up with the updates.
 
