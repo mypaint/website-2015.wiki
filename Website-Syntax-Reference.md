@@ -29,6 +29,7 @@ permalink: /one_word_permalink/
 
 <a name="links"></a>
 [**Links**](#links)
+
 Use Reference Style when it comes to adding Links to your Document. Please keep the order of the reference link in the order of appearance on the document.
 ```md
 This is a [link][link.one]. This is a [second link][link.two]. This is a link that is 
