@@ -1,17 +1,57 @@
 All of our documents on our Jekyll Site are written in Markdown using the [Kramdown] markdown syntax.
 
-Use Reference Style when it comes to adding Link or Images to your Document. With the Kramdown Markdown, you can also assign classes and id to your images.
+<a name="filename"></a>
+[**Filename Formats**](#filename)
 
-```md
-This is a [link].
-![alt text][image]
+TODO: Need to Write
 
-[link]: www.mypaint.org
-[image]: /url/to/image
-{class="post-image" id="float-left"}
+<a name="matter"></a>
+[**Jekyll Front Matter**](#matter)
+
+On all of our blog posts, these are the required in order Front Matter configs:
+```
+layout: post
+title: Title of Blog Post
+author: Jon Doe
+date: YYYY-MM-DD HH:MM:SS
+category: blog
+excerpt: "Summary of your blog post goes here. Keep it less than 250 characters."
 ```
 
-List of Classes and ID for Images. The Classes mainly allow you easily create a Feature Images or just standard post images. The IDs are mainly used for text wrapping.
+On all our website pages just require these three Front Matter configs:
+```
+---
+layout: page
+title: Page Name Goes Here
+permalink: /one_word_permalink/
+---
+```
+
+<a name="links"></a>
+[**Links**](#links)
+Use Reference Style when it comes to adding Links to your Document. Please keep the order of the reference link in the order of appearance on the document.
+```md
+This is a [link][link.one]. This is a [second link][link.two]. This is a link that is 
+pointing to the first [link][link.two].
+
+[link.one]: http://fistlink.com
+[link.two]: http://secondlink.com
+```
+
+<a name="images"></a>
+[**Images**](#images)
+
+Images also use the Reference Style like Links. With the Kramdown Markdown, you can also assign classes and id to your images to follow styles in our for our CSS. 
+
+```md
+![alt text][image.flower]
+
+[image]: /url/to/image/in/assets/folder
+{class="post-image" id="float-left"}
+```
+We like to keep local copies of our images. To upload a image to our site, please follow these [instructions][wiki.upload]
+
+Here are the list of Classes and ID for Images. The Classes mainly allow you easily create a Feature Images or just standard post images. The IDs are mainly used for text wrapping.
 ```css
 
 /* List of Classes */
@@ -44,8 +84,8 @@ List of Classes and ID for Images. The Classes mainly allow you easily create a 
     float: right; 
     }
 ```
-
-**Discourse Comments**
+<a name="comments"></a>
+[**Discourse Comments**](#comments)
 
 MyPaint.Org Blog's Comment system is powered by our Discourse site over at http://community.mypaint.org. Comments are enabled by default for all new posts. If you wish to disable comments for a blog post, add this to your Front Matter of your Markdown document.
 
@@ -69,5 +109,5 @@ discourseID: 128
 ---
 ```
 
-
 [Kramdown]: http://kramdown.gettalong.org/
+[wiki.upload]: https://github.com/mypaint/mypaint.github.io/wiki/Submitting-Blog-Posts%2C-Artwork%2C-or-Brushespacks./_edit#upload
