@@ -12,5 +12,7 @@ We use Jekyll as our CMS and static site generator. To get started you need to i
 
 Please visit [jekyll's] website for more information about using jekyll. Also visit [Github's Bootcamp Page][github.bootcamp] if you want to learn how to get started using Git and Github.
 
+Keep in mind, you only need to use jekyll if you plan to submit patches or help maintain our Website. To Submit a Blog post or your Artowork please visit this Page(TODO CREATE DOCUMENT)
+
 [jekyll's]: https://jekyllrb.com/
 [github.bootcamp]: https://help.github.com/categories/bootcamp/
