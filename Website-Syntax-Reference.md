@@ -122,7 +122,7 @@ comments: off
 ----
 ```
 
-You can also just connect a thread from our Discourse site. This allow you to instead link a thread to the blog post incase the conversation was started on our Community Fourms. Keep in mind that the thread already needs to be created before you post in order for it to work. You will need the `topicId` which is in the thread's URL.
+You can also connect a thread from our Discourse site as the comments thread on the blog post. By default, Discourse already assigns a topicID to a blog post. The only time you would really need to use this is when the conversation already started on the Community forums and warranted a blog post for a wider audience. So the thread will need to exist before you add this to your front matter. So don't use unless you have to. You will need the `topicId` which is in the thread's URL.
 
 ```
 http://community.mypaint.org/t/the-state-of-mypaint-org/128 <-- topicId
