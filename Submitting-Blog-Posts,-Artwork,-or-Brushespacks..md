@@ -14,7 +14,7 @@ In order to submit a blog post on our sit, you will fist need to fork our [mypai
 Blog Post: YYYY-MM-DD Blog Post Title ## New Line
 Paste Blog Post Excerpt Here.
 ```
-After you are done writing, click on the commit button and your repository will be updated. To submit your article to be merge to our website, go to our [website repository][website.repository] and [Create a Pull Request][help.pull-request].
+After you are done writing, click on the commit button and your repository will be updated. To submit your article to be merge to our website, go to our [website repository][repository.website] and [Create a Pull Request][help.pull-request].
 
 <a name="upload"></a>
 [**Submitting Artwork or Uploading Images:**](#upload)
